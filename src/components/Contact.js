@@ -11,7 +11,7 @@ import CVen from "../assets/CV-en.pdf";
 Modal.setAppElement("#root");
 
 const Contact = () => {
-   const { t, locale } = useI18n(); 
+   const { t } = useI18n(); 
   const [isLoading, setIsLoading] = useState(false);
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [modalMessage, setModalMessage] = useState("");
