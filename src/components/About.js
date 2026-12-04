@@ -87,7 +87,7 @@ export default function About() {
 
          <p>
   <Trans i18nKey="AboutMe.description1">
-    I'm <span className="font-semibold text-stone-800">Chaymae Azzi</span>, a <span className="font-semibold text-stone-800">State Engineer in Computer Systems</span> with expertise in software architecture, full-stack development, and system integration. Experienced in production environments at <span className="font-semibold text-orange-600">HOLCIM</span>, I work autonomously across the entire development lifecycle—from UML architectural design to delivery and monitoring—with a strong focus on quality, security, and compliance.
+    I'm <span className="font-semibold text-stone-800">Chaymae Azzi</span>, a <span className="font-semibold text-stone-800">State-Certified Engineer</span> with expertise in software architecture, full-stack development, and system integration. Experienced in production environments at <span className="font-semibold text-orange-600">HOLCIM</span>, I work autonomously across the entire development lifecycle—from UML architectural design to delivery and monitoring—with a strong focus on quality, security, and compliance.
   </Trans>
 </p>
 

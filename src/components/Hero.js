@@ -68,11 +68,9 @@ const cvMap = {
           transition={{ duration: 0.8, delay: 0.5, ease: [0.22, 1, 0.36, 1] }}
           className="mt-5 text-base md:text-lg lg:text-xl text-stone-500 max-w-2xl mx-auto leading-relaxed font-light"
         >
-          <Trans i18nKey="Hero.about">
-            State Engineer in{" "}
-            <span className="font-semibold text-stone-700">Computer Systems</span>{" "}
-            specializing in full-stack development, software architecture, and system integration.
-          </Trans>
+         <Trans i18nKey="Hero.about">
+  <span className="font-semibold text-stone-700">Software Engineer</span> — Full-Stack Development & System Architecture
+</Trans>
         </motion.p>
 
         {/* CTA Buttons */}
